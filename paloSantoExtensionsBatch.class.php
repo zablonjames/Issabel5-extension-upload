@@ -803,6 +803,7 @@ class paloSantoExtensionsBatch
                         'privacyman, alertinfo, ringing, grppre, delay_answer, '.
                         'pricid, pmmaxretries, pmminlength, mohclass) '.
                    'VALUES ("", ?, ?, ?, 0, "", "", "", 0, "", "", "","default")';
+			//Code above is update.
             $params = array(
                 $extension['directdid'],
                 $extension['directdid'],
